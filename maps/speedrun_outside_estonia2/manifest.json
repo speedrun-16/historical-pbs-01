@@ -1,0 +1,64 @@
+{
+  "map": "speedrun_outside_estonia2",
+  "updatedAt": "2026-12-16T12:00:00.525Z",
+  "runs": [
+    {
+      "uid": "ZHOAJGZ7U",
+      "rid": 41790,
+      "hash": "67583b72b8d61576dab0a1f8c94f1c908fa2d68220d629c31ed3f03ad2db7191",
+      "t": 18640,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-04-16T10:08:02Z",
+      "zip": "00018640_STEAM_0_1_771348382_20260416-100802.zip",
+      "files": [
+        {
+          "type": "analysis",
+          "name": "speedrun_outside_estonia2-20260416-#ZHOAJGZ7U.analysis.json",
+          "off": 89,
+          "size": 205194
+        },
+        {
+          "type": "dem",
+          "name": "speedrun_outside_estonia2-20260416-#ZHOAJGZ7U.dem",
+          "off": 205362,
+          "size": 179943
+        },
+        {
+          "type": "replay",
+          "name": "41790.replay.xz",
+          "off": 385350,
+          "size": 34976
+        }
+      ]
+    },
+    {
+      "uid": "39CRVDSGQ",
+      "rid": 41818,
+      "hash": "01121804e93511ca0847bdc6883235f2379c0d15b7b024323c95b45046de94c7",
+      "t": 21728,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-04-16T10:38:42Z",
+      "zip": "00021728_STEAM_0_1_771348382_20260416-103842.zip",
+      "files": [
+        {
+          "type": "analysis",
+          "name": "speedrun_outside_estonia2-20260416-#39CRVDSGQ.analysis.json",
+          "off": 89,
+          "size": 157194
+        },
+        {
+          "type": "dem",
+          "name": "speedrun_outside_estonia2-20260416-#39CRVDSGQ.dem",
+          "off": 157362,
+          "size": 193024
+        },
+        {
+          "type": "replay",
+          "name": "41818.replay.xz",
+          "off": 350431,
+          "size": 25556
+        }
+      ]
+    }
+  ]
+}

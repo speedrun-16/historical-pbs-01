@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-16T06:00:00.468Z",
+  "updatedAt": "2026-12-16T12:00:00.525Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -548,6 +548,12 @@
       "best": 10961,
       "at": "2025-12-30T17:59:46Z",
       "manifest": "maps/speedrun_superspeedrun/manifest.json"
+    },
+    "speedrun_outside_estonia2": {
+      "n": 2,
+      "best": 18640,
+      "at": "2026-04-16T10:38:42Z",
+      "manifest": "maps/speedrun_outside_estonia2/manifest.json"
     },
     "speedrun_several_longer": {
       "n": 7,
