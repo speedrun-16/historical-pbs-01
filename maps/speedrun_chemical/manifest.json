@@ -1,6 +1,6 @@
 {
   "map": "speedrun_chemical",
-  "updatedAt": "2026-10-24T18:00:00.408Z",
+  "updatedAt": "2026-12-17T18:00:00.410Z",
   "runs": [
     {
       "uid": "S4OM413IF",
@@ -347,6 +347,35 @@
           "name": "1899.replay.xz",
           "off": 250002,
           "size": 19440
+        }
+      ]
+    },
+    {
+      "uid": "XNQONXVZA",
+      "rid": 52315,
+      "hash": "79087a10481ba1fef0d6a39487411989620957fa299284f3a51fe481a0f32e37",
+      "t": 9996,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-05-12T21:02:25Z",
+      "zip": "00009996_STEAM_0_1_771348382_20260512-210225.zip",
+      "files": [
+        {
+          "type": "analysis",
+          "name": "speedrun_chemical-20260512-#XNQONXVZA.analysis.json",
+          "off": 81,
+          "size": 128188
+        },
+        {
+          "type": "dem",
+          "name": "speedrun_chemical-20260512-#XNQONXVZA.dem",
+          "off": 128340,
+          "size": 113063
+        },
+        {
+          "type": "replay",
+          "name": "52315.replay.xz",
+          "off": 241448,
+          "size": 19328
         }
       ]
     },

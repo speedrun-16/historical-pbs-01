@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-16T12:00:00.525Z",
+  "updatedAt": "2026-12-17T18:00:00.410Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -964,7 +964,7 @@
       "manifest": "maps/speedrun_crate/manifest.json"
     },
     "speedrun_chemical": {
-      "n": 29,
+      "n": 30,
       "best": 7651,
       "at": "2026-08-18T11:03:57.000Z",
       "manifest": "maps/speedrun_chemical/manifest.json"
