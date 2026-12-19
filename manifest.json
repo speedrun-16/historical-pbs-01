@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-19T12:00:00.599Z",
+  "updatedAt": "2026-12-19T18:00:00.437Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -238,9 +238,9 @@
       "manifest": "maps/speedrun_silent/manifest.json"
     },
     "speedrun_confusion3": {
-      "n": 11,
-      "best": 15089,
-      "at": "2026-08-07T10:49:01.000Z",
+      "n": 12,
+      "best": 15078,
+      "at": "2026-12-19T11:57:10.000Z",
       "manifest": "maps/speedrun_confusion3/manifest.json"
     },
     "speedrun_obzactz": {
