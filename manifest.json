@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-20T00:00:00.417Z",
+  "updatedAt": "2026-12-21T06:00:00.436Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -956,6 +956,12 @@
       "best": 19518,
       "at": "2026-04-29T13:04:35Z",
       "manifest": "maps/speedrun_aqua/manifest.json"
+    },
+    "speedrun_stref_cairo": {
+      "n": 1,
+      "best": 23153,
+      "at": "2026-12-20T23:19:52.000Z",
+      "manifest": "maps/speedrun_stref_cairo/manifest.json"
     },
     "speedrun_crate": {
       "n": 2,
