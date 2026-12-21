@@ -1,7 +1,36 @@
 {
   "map": "speedrun_stref_cairo",
-  "updatedAt": "2026-12-21T06:00:00.436Z",
+  "updatedAt": "2026-12-21T12:00:00.411Z",
   "runs": [
+    {
+      "uid": "VCQCLCLJ3",
+      "rid": 101254,
+      "hash": "fe9fb2fc7e6c4339835ac76d58c5df53d056f9767ca4c6fcb42c83c707dd0fcd",
+      "t": 23135,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-21T00:12:16.000Z",
+      "zip": "00023135_STEAM_0_1_155808091_20261221-001216.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_stref_cairo-20261221-#VCQCLCLJ3.dem",
+          "off": 74,
+          "size": 174110
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_stref_cairo-20261221-#VCQCLCLJ3.analysis.json",
+          "off": 174268,
+          "size": 159133
+        },
+        {
+          "type": "replay",
+          "name": "101254.replay.xz",
+          "off": 333447,
+          "size": 26548
+        }
+      ]
+    },
     {
       "uid": "IOGB7WH18",
       "rid": 101250,

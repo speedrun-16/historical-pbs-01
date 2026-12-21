@@ -1,6 +1,6 @@
 {
   "map": "speedrun_thimple",
-  "updatedAt": "2026-09-19T00:00:00.760Z",
+  "updatedAt": "2026-12-21T12:00:00.608Z",
   "runs": [
     {
       "uid": "QWNEJC8RE",
@@ -86,6 +86,35 @@
           "name": "90220.replay.xz",
           "off": 527512,
           "size": 47752
+        }
+      ]
+    },
+    {
+      "uid": "Y83XUYU1D",
+      "rid": 92027,
+      "hash": "a735076db45add4dfa3cccb84e94b95bd29109c89aac79149ee94dad86e90970",
+      "t": 31585,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-09-18T21:23:28.000Z",
+      "zip": "00031585_STEAM_0_1_155808091_20260918-212328.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_thimple-20260918-#Y83XUYU1D.dem",
+          "off": 70,
+          "size": 237431
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_thimple-20260918-#Y83XUYU1D.analysis.json",
+          "off": 237581,
+          "size": 201228
+        },
+        {
+          "type": "replay",
+          "name": "92027.replay.xz",
+          "off": 438854,
+          "size": 35192
         }
       ]
     },
