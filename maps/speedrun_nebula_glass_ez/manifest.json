@@ -1,7 +1,36 @@
 {
   "map": "speedrun_nebula_glass_ez",
-  "updatedAt": "2026-10-03T12:00:00.463Z",
+  "updatedAt": "2026-12-22T18:00:00.395Z",
   "runs": [
+    {
+      "uid": "94Z6GGM1A",
+      "rid": 94309,
+      "hash": "57686aab81b20475033c63a97a1e35984e13c73956c7f432c428c9c4c8106501",
+      "t": 12579,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-10-03T08:42:57.000Z",
+      "zip": "00012579_STEAM_0_1_155808091_20261003-084257.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_nebula_glass_ez-20261003-#94Z6GGM1A.dem",
+          "off": 78,
+          "size": 111219
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_nebula_glass_ez-20261003-#94Z6GGM1A.analysis.json",
+          "off": 111385,
+          "size": 92557
+        },
+        {
+          "type": "replay",
+          "name": "94309.replay.xz",
+          "off": 203987,
+          "size": 16200
+        }
+      ]
+    },
     {
       "uid": "Y8Y36FHWZ",
       "rid": 92038,
