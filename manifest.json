@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-23T06:00:00.581Z",
+  "updatedAt": "2026-12-23T12:00:00.377Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -686,6 +686,12 @@
       "best": 12148,
       "at": "2025-10-18T17:41:41Z",
       "manifest": "maps/deathrun_forest2_final/manifest.json"
+    },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 43624,
+      "at": "2026-12-23T01:54:24.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
       "n": 2,
