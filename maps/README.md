@@ -6,9 +6,9 @@ Map-level archive directory for historical personal best records.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 178 |
-| Archived PBs | 1010 |
-| Latest Update | 2026-12-21 |
+| Maps | 179 |
+| Archived PBs | 1011 |
+| Latest Update | 2026-12-22 |
 
 ## Structure
 

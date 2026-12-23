@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-22T18:00:00.395Z",
+  "updatedAt": "2026-12-23T06:00:00.581Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -704,6 +704,12 @@
       "best": 168528,
       "at": "2026-11-21T10:18:20.000Z",
       "manifest": "maps/speedrun_emevaelx3/manifest.json"
+    },
+    "speedrun_stref_amazon": {
+      "n": 1,
+      "best": 23978,
+      "at": "2026-12-22T23:56:38.000Z",
+      "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "speedrun_thimple": {
       "n": 6,
