@@ -1,7 +1,36 @@
 {
   "map": "speedrun_vantara2",
-  "updatedAt": "2026-12-23T18:00:00.374Z",
+  "updatedAt": "2026-12-27T12:00:00.365Z",
   "runs": [
+    {
+      "uid": "CWPWXYQB3",
+      "rid": 101616,
+      "hash": "97b60a6ba4dec86b18ec241aab386a364d9f0874b41543bd547d63aaf1ea45f2",
+      "t": 35034,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-23T20:21:43.000Z",
+      "zip": "00035034_STEAM_0_1_87291981_20261223-202143.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_vantara2-20261223-#CWPWXYQB3.dem",
+          "off": 71,
+          "size": 456808
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_vantara2-20261223-#CWPWXYQB3.analysis.json",
+          "off": 456960,
+          "size": 1694613
+        },
+        {
+          "type": "replay",
+          "name": "101616.replay.xz",
+          "off": 2151619,
+          "size": 242804
+        }
+      ]
+    },
     {
       "uid": "VZ0160BJZ",
       "rid": 101522,

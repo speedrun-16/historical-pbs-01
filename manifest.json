@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-23T18:00:00.374Z",
+  "updatedAt": "2026-12-27T12:00:00.365Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -298,9 +298,9 @@
       "manifest": "maps/speedrun_evidenz/manifest.json"
     },
     "speedrun_vantara2": {
-      "n": 1,
-      "best": 59940,
-      "at": "2026-12-22T17:00:53.000Z",
+      "n": 2,
+      "best": 35034,
+      "at": "2026-12-23T20:21:43.000Z",
       "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "deathrun_fusion_wild": {
@@ -718,9 +718,9 @@
       "manifest": "maps/speedrun_emevaelx3/manifest.json"
     },
     "speedrun_stref_amazon": {
-      "n": 1,
-      "best": 23978,
-      "at": "2026-12-22T23:56:38.000Z",
+      "n": 2,
+      "best": 18308,
+      "at": "2026-12-23T19:28:03.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "speedrun_thimple": {
