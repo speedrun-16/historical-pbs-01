@@ -1,6 +1,6 @@
 {
   "map": "deathrun_fusion_ancient",
-  "updatedAt": "2026-06-19T06:30:35.706388Z",
+  "updatedAt": "2026-12-27T18:00:00.461Z",
   "runs": [
     {
       "uid": "3EW3DIPIV",
@@ -28,6 +28,35 @@
           "name": "1577.replay.xz",
           "off": 282935,
           "size": 24312
+        }
+      ]
+    },
+    {
+      "uid": "IIJ1IZPGP",
+      "rid": 102278,
+      "hash": "56893a2e36128c6e4ba4e37432b15af9810356c83bc2a2c6a685fd579502bcff",
+      "t": 14232,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-27T11:58:58.000Z",
+      "zip": "00014232_STEAM_0_1_155808091_20261227-115858.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_fusion_ancient-20261227-#IIJ1IZPGP.dem",
+          "off": 77,
+          "size": 124178
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_fusion_ancient-20261227-#IIJ1IZPGP.analysis.json",
+          "off": 124342,
+          "size": 19596
+        },
+        {
+          "type": "replay",
+          "name": "102278.replay.xz",
+          "off": 143984,
+          "size": 16972
         }
       ]
     }

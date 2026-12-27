@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-27T12:00:00.365Z",
+  "updatedAt": "2026-12-27T18:00:00.461Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -694,9 +694,9 @@
       "manifest": "maps/deathrun_forest2_final/manifest.json"
     },
     "speedrun_solivore": {
-      "n": 1,
-      "best": 43624,
-      "at": "2026-12-23T01:54:24.000Z",
+      "n": 2,
+      "best": 39539,
+      "at": "2026-12-26T19:01:51.000Z",
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
@@ -916,9 +916,9 @@
       "manifest": "maps/speedrun_meowkatoz2/manifest.json"
     },
     "deathrun_fusion_ancient": {
-      "n": 1,
+      "n": 2,
       "best": 12809,
-      "at": "2025-09-16T15:43:15Z",
+      "at": "2026-12-27T11:58:58.000Z",
       "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_tibia": {
