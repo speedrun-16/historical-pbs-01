@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-27T18:00:00.461Z",
+  "updatedAt": "2026-12-28T00:00:00.198Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -298,9 +298,9 @@
       "manifest": "maps/speedrun_evidenz/manifest.json"
     },
     "speedrun_vantara2": {
-      "n": 2,
-      "best": 35034,
-      "at": "2026-12-23T20:21:43.000Z",
+      "n": 3,
+      "best": 33410,
+      "at": "2026-12-27T11:40:25.000Z",
       "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "deathrun_fusion_wild": {
