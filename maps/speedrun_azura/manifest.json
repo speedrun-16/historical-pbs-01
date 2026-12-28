@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_azura",
+  "updatedAt": "2026-12-28T18:00:00.085Z",
+  "runs": [
+    {
+      "uid": "CINCKJMVC",
+      "rid": 102044,
+      "hash": "20a7c3be8c30b715576e9acf0a00f9c50e3db9381167784b4c9bd6664af93fba",
+      "t": 40745,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-26T19:54:54.000Z",
+      "zip": "00040745_STEAM_0_1_87291981_20261226-195454.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_azura-20261226-#CINCKJMVC.dem",
+          "off": 68,
+          "size": 362406
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_azura-20261226-#CINCKJMVC.analysis.json",
+          "off": 362552,
+          "size": 50798
+        },
+        {
+          "type": "replay",
+          "name": "102044.replay.xz",
+          "off": 413396,
+          "size": 127652
+        }
+      ]
+    }
+  ]
+}

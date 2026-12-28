@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-28T06:00:00.217Z",
+  "updatedAt": "2026-12-28T18:00:00.805Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -346,9 +346,9 @@
       "manifest": "maps/speedrun_pool_simple/manifest.json"
     },
     "speedrun_620s": {
-      "n": 10,
-      "best": 20603,
-      "at": "2026-09-25T12:29:49.000Z",
+      "n": 11,
+      "best": 15297,
+      "at": "2026-12-23T19:39:53.000Z",
       "manifest": "maps/speedrun_620s/manifest.json"
     },
     "deathrun_dust2010": {
@@ -694,9 +694,9 @@
       "manifest": "maps/deathrun_forest2_final/manifest.json"
     },
     "speedrun_solivore": {
-      "n": 2,
-      "best": 39539,
-      "at": "2026-12-26T19:01:51.000Z",
+      "n": 6,
+      "best": 34031,
+      "at": "2026-12-27T17:06:08.000Z",
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
@@ -842,6 +842,12 @@
       "best": 23120,
       "at": "2025-11-14T11:55:11Z",
       "manifest": "maps/speedrun_tarantula/manifest.json"
+    },
+    "speedrun_azura": {
+      "n": 1,
+      "best": 40745,
+      "at": "2026-12-26T19:54:54.000Z",
+      "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_otton": {
       "n": 2,
