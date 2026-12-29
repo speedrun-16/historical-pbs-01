@@ -1,7 +1,65 @@
 {
   "map": "speedrun_solivore",
-  "updatedAt": "2026-12-28T18:00:00.805Z",
+  "updatedAt": "2026-12-29T00:00:00.334Z",
   "runs": [
+    {
+      "uid": "T2VK5KHFK",
+      "rid": 102548,
+      "hash": "5ed90496ad0ac07fafce708c2477f81721c630a268a9ed7277863f6ccdfaf4a3",
+      "t": 31750,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-28T17:26:57.000Z",
+      "zip": "00031750_STEAM_0_1_87291981_20261228-172657.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_solivore-20261228-#T2VK5KHFK.dem",
+          "off": 71,
+          "size": 359219
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_solivore-20261228-#T2VK5KHFK.analysis.json",
+          "off": 359371,
+          "size": 41760
+        },
+        {
+          "type": "replay",
+          "name": "102548.replay.xz",
+          "off": 401177,
+          "size": 149404
+        }
+      ]
+    },
+    {
+      "uid": "2XB71AP2N",
+      "rid": 102546,
+      "hash": "d510a0c5d6b7a4b22b437f998b040fee36643208a6aec40325db318ccd7a8ad6",
+      "t": 33488,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-28T17:20:00.000Z",
+      "zip": "00033488_STEAM_0_1_87291981_20261228-172000.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_solivore-20261228-#2XB71AP2N.dem",
+          "off": 71,
+          "size": 338706
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_solivore-20261228-#2XB71AP2N.analysis.json",
+          "off": 338858,
+          "size": 45474
+        },
+        {
+          "type": "replay",
+          "name": "102546.replay.xz",
+          "off": 384378,
+          "size": 124824
+        }
+      ]
+    },
     {
       "uid": "CB63NUFAB",
       "rid": 102242,
