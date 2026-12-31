@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-30T00:00:00.175Z",
+  "updatedAt": "2026-12-31T00:00:00.162Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1048,9 +1048,9 @@
       "manifest": "maps/de_train/manifest.json"
     },
     "speedrun_euphoria": {
-      "n": 8,
+      "n": 9,
       "best": 15052,
-      "at": "2026-07-17T11:58:51.000Z",
+      "at": "2026-12-30T17:58:34.000Z",
       "manifest": "maps/speedrun_euphoria/manifest.json"
     },
     "deathrun_grass": {

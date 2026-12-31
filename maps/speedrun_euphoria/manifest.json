@@ -1,6 +1,6 @@
 {
   "map": "speedrun_euphoria",
-  "updatedAt": "2026-07-17T18:00:00.681Z",
+  "updatedAt": "2026-12-31T00:00:00.162Z",
   "runs": [
     {
       "uid": "C22U8P9MK",
@@ -115,6 +115,35 @@
           "name": "2512.replay.xz",
           "off": 465705,
           "size": 44860
+        }
+      ]
+    },
+    {
+      "uid": "KB0WEDTE0",
+      "rid": 103095,
+      "hash": "41d3d445c5662d5c266d9c60d9d9afba06bd00f77706c999299d2c14bef1f7ed",
+      "t": 23938,
+      "sid": "STEAM_0:0:24751394",
+      "at": "2026-12-30T17:58:34.000Z",
+      "zip": "00023938_STEAM_0_0_24751394_20261230-175834.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_euphoria-20261230-#KB0WEDTE0.dem",
+          "off": 71,
+          "size": 217716
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_euphoria-20261230-#KB0WEDTE0.analysis.json",
+          "off": 217868,
+          "size": 87579
+        },
+        {
+          "type": "replay",
+          "name": "103095.replay.xz",
+          "off": 305493,
+          "size": 45324
         }
       ]
     },
