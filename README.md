@@ -6,8 +6,8 @@ Personal best demo archive for historical personal best records.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 183 |
-| Archived PBs | 1031 |
+| Maps | 184 |
+| Archived PBs | 1033 |
 | Latest Update | 2026-12-30 |
 
 ## Structure
