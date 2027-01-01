@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2026-12-31T06:00:00.148Z",
+  "updatedAt": "2027-01-01T00:00:00.194Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -394,7 +394,7 @@
       "manifest": "maps/speedrun_abstract/manifest.json"
     },
     "speedrun_df_r7_brigi": {
-      "n": 5,
+      "n": 6,
       "best": 14975,
       "at": "2026-08-27T00:08:26.000Z",
       "manifest": "maps/speedrun_df_r7_brigi/manifest.json"
@@ -724,7 +724,7 @@
       "manifest": "maps/speedrun_emevaelx3/manifest.json"
     },
     "speedrun_stref_amazon": {
-      "n": 2,
+      "n": 3,
       "best": 18308,
       "at": "2026-12-23T19:28:03.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"

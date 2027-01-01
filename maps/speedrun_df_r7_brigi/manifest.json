@@ -1,6 +1,6 @@
 {
   "map": "speedrun_df_r7_brigi",
-  "updatedAt": "2026-09-25T18:00:00.503Z",
+  "updatedAt": "2027-01-01T00:00:00.072Z",
   "runs": [
     {
       "uid": "74H13O8XG",
@@ -86,6 +86,35 @@
           "name": "87402.replay.xz",
           "off": 359865,
           "size": 27900
+        }
+      ]
+    },
+    {
+      "uid": "0EYQBH3BD",
+      "rid": 86906,
+      "hash": "0087c78d801b5378e33e7b7261d2bcc913c8309524628fa067e4357de17ee9af",
+      "t": 17057,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-08-26T09:41:07.000Z",
+      "zip": "00017057_STEAM_0_1_155808091_20260826-094107.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_df_r7_brigi-20260826-#0EYQBH3BD.dem",
+          "off": 74,
+          "size": 138475
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_df_r7_brigi-20260826-#0EYQBH3BD.analysis.json",
+          "off": 138633,
+          "size": 118700
+        },
+        {
+          "type": "replay",
+          "name": "86906.replay.xz",
+          "off": 257378,
+          "size": 19880
         }
       ]
     },
