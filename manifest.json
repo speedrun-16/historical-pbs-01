@@ -1,7 +1,7 @@
 {
   "category": null,
   "categoryName": "Historical PBs",
-  "updatedAt": "2027-01-01T00:00:00.194Z",
+  "updatedAt": "2027-01-02T00:00:00.062Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -932,6 +932,12 @@
       "best": 10254,
       "at": "2025-10-12T08:53:18Z",
       "manifest": "maps/speedrun_meowkatoz2/manifest.json"
+    },
+    "speedrun_fula_color": {
+      "n": 1,
+      "best": 29304,
+      "at": "2027-01-01T17:55:10.000Z",
+      "manifest": "maps/speedrun_fula_color/manifest.json"
     },
     "deathrun_fusion_ancient": {
       "n": 2,
